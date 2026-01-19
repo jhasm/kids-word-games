@@ -4,7 +4,13 @@ A collection of fun, educational word games for kids that run entirely in the br
 
 ## Play Now
 
-Open [`games.html`](./games.html) in your browser to start playing!
+Open [`index.html`](./index.html) in your browser, or run the dev server:
+
+```bash
+npm install && npm run dev
+```
+
+Then visit http://localhost:3000
 
 ## Available Games
 
@@ -31,7 +37,7 @@ Open [`games.html`](./games.html) in your browser to start playing!
 Simply open any game HTML file in your browser:
 
 ```bash
-open games.html                                        # Game hub
+open index.html                                        # Game hub
 open src/games/word-serach-01/word-search-game.html   # Word Search
 ```
 
@@ -46,7 +52,7 @@ npm run dev      # Start dev server at localhost:3000
 
 ```
 kids-word-games/
-├── games.html                 # Game hub / home page
+├── index.html                 # Game hub / home page
 ├── src/
 │   ├── games/
 │   │   └── word-serach-01/    # Word Search game
@@ -54,7 +60,6 @@ kids-word-games/
 │   │       └── how-to-play.md
 │   ├── utils/                 # Shared utilities
 │   └── styles/                # Shared styles
-└── index.html                 # Vite entry point
 ```
 
 ## Development
@@ -73,7 +78,7 @@ npm run typecheck    # TypeScript check
 
 ## Tech Stack
 
-- **Vite** - Build tool
+- **Vite** - Build tool & dev server
 - **TypeScript** - Type safety
 - **Vitest** - Testing
 - **ESLint + Prettier** - Code quality
@@ -83,7 +88,7 @@ npm run typecheck    # TypeScript check
 1. Create a folder in `src/games/your-game-name/`
 2. Add your game HTML file (can be standalone or use the build system)
 3. Add a `how-to-play.md` with instructions
-4. Add the game to `games.html` hub
+4. Add the game card to `index.html`
 5. Update this README
 
 ## License
