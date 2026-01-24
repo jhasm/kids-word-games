@@ -4,7 +4,9 @@ A collection of fun, educational word games for kids that run entirely in the br
 
 ## Play Now
 
-Open [`index.html`](./index.html) in your browser, or run the dev server:
+**[Play Online](https://jhasm.github.io/kids-word-games)** - No installation required!
+
+Or run locally by opening [`index.html`](./index.html) in your browser, or run the dev server:
 
 ```bash
 npm install && npm run dev
@@ -14,12 +16,12 @@ Then visit http://localhost:3000
 
 ## Available Games
 
-| Game                                                            | Description                               | Difficulty           | Status      |
-| --------------------------------------------------------------- | ----------------------------------------- | -------------------- | ----------- |
-| [Word Search](./src/games/word-serach-01/word-search-game.html) | Find hidden words in a letter grid        | Easy / Medium / Hard | Available   |
-| Crossword Puzzle                                                | Classic crossword with kid-friendly clues | -                    | Coming Soon |
-| Word Guess                                                      | Guess the word one letter at a time       | -                    | Coming Soon |
-| Anagram Scramble                                                | Unscramble letters to find words          | -                    | Coming Soon |
+| Game                                                                                                                                                                       | Description                               | Difficulty           | Status      |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | -------------------- | ----------- |
+| Word Search - [Play](https://jhasm.github.io/kids-word-games/src/games/word-serach-01/word-search-game.html) \| [Source](./src/games/word-serach-01/word-search-game.html) | Find hidden words in a letter grid        | Easy / Medium / Hard | Available   |
+| Crossword Puzzle                                                                                                                                                           | Classic crossword with kid-friendly clues | -                    | Coming Soon |
+| Word Guess                                                                                                                                                                 | Guess the word one letter at a time       | -                    | Coming Soon |
+| Anagram Scramble                                                                                                                                                           | Unscramble letters to find words          | -                    | Coming Soon |
 
 ## Features
 
@@ -50,16 +52,16 @@ npm run dev      # Start dev server at localhost:3000
 
 ## Project Structure
 
-```
+```markdown
 kids-word-games/
-├── index.html                 # Game hub / home page
+├── index.html # Game hub / home page
 ├── src/
-│   ├── games/
-│   │   └── word-serach-01/    # Word Search game
-│   │       ├── word-search-game.html
-│   │       └── how-to-play.md
-│   ├── utils/                 # Shared utilities
-│   └── styles/                # Shared styles
+│ ├── games/
+│ │ └── word-serach-01/ # Word Search game
+│ │ ├── word-search-game.html
+│ │ └── how-to-play.md
+│ ├── utils/ # Shared utilities
+│ └── styles/ # Shared styles
 ```
 
 ## Development
